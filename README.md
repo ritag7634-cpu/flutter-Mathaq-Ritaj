@@ -33,7 +33,8 @@
 يتميز التطبيق بإمكانية البحث عن الوجبات وتصنيفها حسب النوع، بالإضافة إلى إمكانية إضافة أكثر من وجبة إلى سلة المشتريات وحساب السعر الإجمالي تلقائياً.
 
 كما يحتوي التطبيق على إنشاء حساب وتسجيل الدخول، وتأكيد الطلب.
-
+فيديو التشغيل
+[رابط الفيديو](https://drive.google.com/file/d/1uBiuoBUVbrcrA6jbh3BXo2bDZJaMN7ca/view?usp=drivesdk)
 ⸻
 
 
@@ -74,3 +75,5 @@ Additional Feature: Search, Categories, and Shopping Cart.
 The application allows users to search for food items and filter them by category.
 
 Users can also add multiple food items to the shopping cart. The application automatically calculates the total price and allows users to confirm their orders.
+Demo Video
+[Video link](https://drive.google.com/file/d/1uBiuoBUVbrcrA6jbh3BXo2bDZJaMN7ca/view?usp=drivesdk)
